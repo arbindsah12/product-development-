@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-Solutions | Admin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="AI-Solutions home">
+      <span class="brand-mark">AI</span>
+      <span>AI-Solutions</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="events.html">Events</a>
+      <a href="articles.html">Articles</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="admin-page" id="adminPage">
+    <section class="admin-login" id="adminLogin">
+      <p class="eyebrow">Secure admin area</p>
+      <h1>Admin login</h1>
+      <form id="adminLoginForm">
+        <label for="adminUser">Username</label>
+        <input id="adminUser" required>
+        <label for="adminPassword">Password</label>
+        <input id="adminPassword" type="password" required>
+        <button class="button primary" type="submit">Login</button>
+        <p class="form-status" id="loginStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="admin-dashboard" id="adminDashboard" hidden>
+      <div class="dashboard-top">
+        <div>
+          <p class="eyebrow">Admin dashboard</p>
+          <h1>Customer inquiries</h1>
+        </div>
+        <div class="dashboard-actions">
+          <button class="button secondary" type="button" id="exportCsv">Export CSV</button>
+          <button class="button danger" type="button" id="clearInquiries">Clear data</button>
+        </div>
+      </div>
+      <div class="dashboard-cards">
+        <article>
+          <span>Total inquiries</span>
+          <strong id="totalInquiries">0</strong>
+        </article>
+        <article>
+          <span>Countries</span>
+          <strong id="countryCount">0</strong>
+        </article>
+        <article>
+          <span>Latest request</span>
+          <strong id="latestRequest">None</strong>
+        </article>
+      </div>
+      <div class="dashboard-note">
+        <strong>Inquiry records</strong>
+        <span>All submitted customer details are shown below for the administrator, including phone number and full job details.</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Company</th>
+              <th>Country</th>
+              <th>Job title</th>
+              <th>Job details</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="inquiryTable"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>AI-Solutions prototype for CET333 Product Development</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

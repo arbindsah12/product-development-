@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-Solutions | Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="AI-Solutions home">
+      <span class="brand-mark">AI</span>
+      <span>AI-Solutions</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="events.html">Events</a>
+      <a href="articles.html">Articles</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section contact-section page-contact">
+      <div class="section-inner contact-layout">
+        <div>
+          <p class="eyebrow">Contact us</p>
+          <h1>Send your job requirement</h1>
+          <p class="lead">Customers can submit name, email, phone, company, country, job title, and job details without creating an account.</p>
+          <div class="contact-note">
+            <strong>XAMPP MySQL storage</strong>
+            <span>Submissions are saved locally in the XAMPP MySQL database and can be viewed in the admin dashboard.</span>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+          <div class="form-row">
+            <label for="company">Company name</label>
+            <input id="company" name="company" autocomplete="organization" required>
+          </div>
+          <div class="form-row">
+            <label for="country">Country</label>
+            <select id="country" name="country" required>
+              <option value="">Select country</option>
+              <option>Nepal</option>
+              <option>United Kingdom</option>
+              <option>India</option>
+              <option>United States</option>
+              <option>Australia</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="jobTitle">Job title</label>
+            <input id="jobTitle" name="jobTitle" required>
+          </div>
+          <div class="form-row full">
+            <label for="jobDetails">Job details</label>
+            <textarea id="jobDetails" name="jobDetails" rows="5" required></textarea>
+          </div>
+          <button class="button primary full" type="submit">Submit inquiry</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>AI-Solutions prototype for CET333 Product Development</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

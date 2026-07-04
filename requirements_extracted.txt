@@ -1,0 +1,101 @@
+
+--- PAGE 1 ---
+
+CET333 Product Development  
+Requirements Specification Document 
+ 
+Name:  Arbind Sah      
+Programme: BSc (Hons) Computer Systems Engineering 
+ 
+Overview 
+A professional website for AI -Solutions, a Sunderland -based AI startup company. The system will 
+showcase the company’s software solutions, services, articles, customer feedback, promotional events, 
+and company information. The website will also include an AI chatbot system to assist customers with 
+inquiries and improve user interaction. Additionally, a secure admin panel will be developed to manage 
+customer inquiries and website content. 
+ 
+Product to be delivered to client 
+The product to be delivered to the client is a fully functional AI -Solutions company website 
+with AI chatbot integration. The website will provide information about the company’s software 
+solutions, past projects, customer feedback, promotional events, and  technical articles. 
+Customers will be able to contact the company using a Contact Us form by providing their 
+name, email address, phone number, company name, country, job title, and job details.  
+The website will also contain a password -protected admin panel for viewing and managing 
+customer inquiries and website data. The prototype will focus on delivering essential 
+functionalities, responsive design, secure admin access, and interactive AI chatbo t support. 
+ 
+Client requirements 
+ID Requirement 
+FR1 Display company software solutions 
+FR2 Display past projects and services 
+FR3 Provide contact form 
+FR4 Collect user data 
+FR5 Validate form input 
+FR6 Store inquiries in database 
+FR7 Admin login (secure access) 
+FR8 Admin dashboard to view inquiries 
+FR9 Count total customer inquiries 
+NFR1 Security (data protection, login) 
+NFR2 Usability (easy navigation) 
+NFR3 Performance (fast response time) 
+ 
+Non-Functional Requirements 
+ 
+ID Requirement 
+NFR1 Security (secure admin login and data protection) 
+NFR2 Usability (easy navigation and user-friendly interface) 
+NFR3 Performance (fast loading and response time) 
+NFR4 Responsive web design 
+NFR5 Browser compatibility 
+ 
+
+--- PAGE 2 ---
+
+Constraints  
+The major constraint for this project is the 13 -week completion timeframe. Due to limited time, 
+advanced AI functionalities may not be fully implemented. The AI chatbot will mainly focus on basic 
+customer interaction and predefined responses. The project w ill be developed mainly for academic 
+purposes using available resources and technologies. 
+ 
+Resources 
+Name of the Developer: Arbind Sah 
+Name of the Client: Anil Pande 
+ 
+Hardware Resources: 
+• Laptop: Acer go swift 14  
+• Processor: Intel(R) Core(TM) Ultra 5 125H (1.20 GHz) 
+• Storage: 512 GB SSD 
+• Operating System: Windows 11 x64-bit 
+• Graphic card: Intel(R) Arc(TM) Graphics (128 MB) 
+ 
+Software Resources: 
+• Visual Studio Code for code editor 
+• XAMPP for local server environment 
+• MySQL for database 
+• Chrome/Firefox for testing 
+• Draw.io for diagrams 
+• Figma for wireframe design 
+With the right hardware and software components, there is more efficient work, resulting in faster 
+development cycles and higher-quality end products. 
+ 
+Evaluation 
+After gathering the client requirements, the website will be designed, developed, and tested according 
+to the functional and non-functional requirements. System testing will be carried out to verify all 
+website features, including the Contact Us form, admin panel, and AI chatbot functionalities. User 
+feedback and client meetings will be used to evaluate usability, security, responsiveness, and overall 
+system performance before final deployment and video demonstration. 
+ 
+Client Sign-off  
+ 
+ 
+ 
+Signature: 
+ 
+ 
+ 
+ 
+Date 
+ 
+ 
+ 
+ 
